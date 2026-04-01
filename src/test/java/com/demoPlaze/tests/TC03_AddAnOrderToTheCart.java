@@ -60,6 +60,7 @@ public class TC03_AddAnOrderToTheCart extends BaseTest{
                 .clickOnPlaceOrder()
                 .clickOnPurchase()
                 .acceptAlert();
+        //Invalid purchase
     }
 
     @Test (priority = 3)
@@ -71,6 +72,7 @@ public class TC03_AddAnOrderToTheCart extends BaseTest{
                 .acceptAlert()
                 .clickOnCartBtn()
                 .clickOnDelete();
+        //Invalid Purchase
     }
 
 }
