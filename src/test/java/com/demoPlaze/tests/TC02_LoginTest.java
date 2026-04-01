@@ -64,7 +64,7 @@ public class TC02_LoginTest extends BaseTest {
     public void verifyInvalidLogin2 (){
         loginPage.clickOnHomepageLoginBtn()
                 .enterLoginEmail("islambahaa22@gmail.com")
-                .enterPassword("12345678910")
+                .enterPassword("1234567891000")
                 .clickOnLoginBtn();
 
         WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
